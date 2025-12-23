@@ -1,0 +1,18 @@
+---
+listing:
+  contents:
+    - "*/*/*.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+
+format:
+  html:
+    css: _articles.css
+    body-classes: article-listing-page
+---
+

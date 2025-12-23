@@ -1,0 +1,89 @@
+---
+layout: full
+listing:
+  contents: 
+    - "articles/*/*/*.qmd"
+    - "projects/*/*.qmd"
+  type: default
+  sort: "date desc"
+  sort-ui: false
+  filter-ui: false
+  categories: false 
+  page-size: 8
+  image-align: right      
+  image-height: "150px"
+  fields: [image, title, description, date, reading-time]
+  field-display-names:
+    reading-time: "min"
+---
+
+```{=html}
+<div id="heroCarousel" class="carousel slide hero-wide mb-5" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner h-100">
+    <div class="carousel-item active h-100">
+      <img src="articles/research/mars_airfoil/cover.png" class="hero-bg-img" alt="封面文章 1">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <span class="badge-label">Aerodynamics</span>
+        <h1 class="hero-title">Martian Airfoil Design</h1>
+        <p class="hero-subtitle">Aerodynamics at Low Reynolds Numbers: Overcoming Martian Atmospheric Constraints via DNS-Driven Design</p>
+        <a href="articles/research/mars_airfoil/index.pdf" class="btn-read">READ ARTICLE</a>
+      </div>
+    </div>
+    
+    <div class="carousel-item h-100">
+      <img src="projects/synthetic-bio/cover.jpg" class="hero-bg-img" alt="封面文章 2">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <span class="badge-label">Biology</span>
+        <h1 class="hero-title">Programming Life at the Molecular Level</h1>
+        <p class="hero-subtitle">Refining CRISPR-Cas9 to target specific genetic sequences with precision.</p>
+        <a href="projects/synthetic-bio/index.qmd" class="btn-read">EXPLORE PROJECT</a>
+      </div>
+    </div>
+
+    <div class="carousel-item h-100">
+      <img src="articles/dark-matter/cover.jpg" class="hero-bg-img" alt="封面文章 3">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <span class="badge-label">Astrophysics</span>
+        <h1 class="hero-title">Dark Matter: The Invisible Web</h1>
+        <p class="hero-subtitle">New clues from the James Webb Space Telescope on gravitational effects.</p>
+        <a href="articles/dark-matter/index.qmd" class="btn-read">LEARN MORE</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="section-title-custom">Research / Project</div>
+
+<div class="main-content-grid">
+  <div class="sidebar-wrapper">
+    <div class="submit-card">
+      <h3>Submit Your Paper</h3>
+      <p>Share your research with our global scientific community.</p>
+      <ul class="submit-benefits">
+        <li>Peer Reviewed</li>
+        <li>Open Access</li>
+        <li>Rapid Publication</li>
+      </ul>
+      <a href="submission.qmd" class="btn-submit">SUBMIT NOW</a>
+    </div>
+  </div>
+</div>
+```
